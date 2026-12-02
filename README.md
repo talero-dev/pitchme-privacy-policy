@@ -15,7 +15,7 @@
 | Оператор (контролёр) данных | Индивидуальный предприниматель LEU KRASOUSKI (Individual Entrepreneur LEU KRASOUSKI), торговое наименование Talero Apps (Грузия, идентификационный номер 306553501) |
 | Контакт | [talero.dev@gmail.com](mailto:talero.dev@gmail.com) |
 | Дата вступления в силу | 2 декабря 2026 г. |
-| Версия документа | 1.2 |
+| Версия документа | 1.3 |
 
 Тексты на русском и английском языках совпадают по содержанию. Если между ними найдётся расхождение, применяется русская версия.
 
@@ -375,7 +375,7 @@ Pitch.me не предназначен для детей. Пользоватьс
 
 <a id="ru-15"></a>
 
-Google обрабатывает данные AdMob и Firebase (в том числе из текущей тестовой сборки) на серверах в разных странах, в том числе в США, по своим условиям обработки данных. Страна размещения сервера Pitch.me ещё не выбрана; мы укажем её в этой политике до запуска полной версии. При передаче данных за пределы ЕЭЗ, Великобритании или Бразилии мы используем предусмотренные законом механизмы, например стандартные договорные условия. Оператор находится в Грузии; запросы и сообщения, отправленные на [talero.dev@gmail.com](mailto:talero.dev@gmail.com), он получает и рассматривает там.
+Google обрабатывает данные AdMob и Firebase (в том числе из текущей тестовой сборки) на серверах в разных странах, в том числе в США, по своим условиям обработки данных. Страна размещения сервера Pitch.me ещё не выбрана; мы укажем её в этой политике до запуска полной версии. Условия обработки данных Google включают стандартные договорные условия ЕС, а также их британскую и швейцарскую версии, для данных, которые покидают ЕЭЗ, Великобританию и Швейцарию. Оператор зарегистрирован в Грузии; решения ЕС или Великобритании об адекватности защиты данных для Грузии нет. Запросы и сообщения, которые вы отправляете на talero.dev@gmail.com, попадают напрямую к оператору и рассматриваются в Грузии; GDPR и UK GDPR к этой обработке всё равно применяются. До запуска полной версии мы укажем здесь страну сервера и механизм защиты для передачи данных на него.
 
 ### 16. Демо-режим и тестовые сборки
 
@@ -399,7 +399,7 @@ Google обрабатывает данные AdMob и Firebase (в том чис
 
 Мы будем обновлять эту политику, в частности перед запуском полной версии с сервером Pitch.me. Новая версия публикуется по тому же адресу с новой датой. О существенных изменениях мы сообщим в приложении.
 
-**Изменения.** Версия 1.2 (2 декабря 2026 г.): обновлены сведения об операторе; обработка данных не изменилась. Версия 1.1 (11 ноября 2026 г.): Firebase Crashlytics, Google Analytics for Firebase и Firebase Cloud Messaging входят в тестовую сборку; удаление аккаунта в демо-режиме сразу стирает демо-данные на устройстве; пароль в демо хранится в виде хеша с солью.
+**Изменения.** Версия 1.3 (2 декабря 2026 г.): в разделе 15 описано, как данные попадают к оператору в Грузии. Версия 1.2 (2 декабря 2026 г.): обновлены сведения об операторе; обработка данных не изменилась. Версия 1.1 (11 ноября 2026 г.): Firebase Crashlytics, Google Analytics for Firebase и Firebase Cloud Messaging входят в тестовую сборку; удаление аккаунта в демо-режиме сразу стирает демо-данные на устройстве; пароль в демо хранится в виде хеша с солью.
 
 ### 18. Контакты
 
@@ -422,7 +422,7 @@ Google обрабатывает данные AdMob и Firebase (в том чис
 | Data controller | Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps (Georgia, identification number 306553501) |
 | Contact | [talero.dev@gmail.com](mailto:talero.dev@gmail.com) |
 | Effective date | December 2, 2026 |
-| Document version | 1.2 |
+| Document version | 1.3 |
 
 The Russian and English texts have the same content. If they differ, the Russian version prevails.
 
@@ -782,7 +782,7 @@ No system is perfectly secure. If we learn of a breach affecting your data, we w
 
 <a id="en-15"></a>
 
-Google processes AdMob and Firebase data (including data from the current test build) on servers in several countries, including the United States, under its data processing terms. The hosting country of the Pitch.me server has not been chosen yet; we will name it here before the full service launches. When data leaves the EEA, the UK or Brazil, we use the safeguards the law provides, such as standard contractual clauses. The operator is located in Georgia; requests and messages sent to [talero.dev@gmail.com](mailto:talero.dev@gmail.com) are received and handled by the operator there.
+Google processes AdMob and Firebase data (including data from the current test build) on servers in several countries, including the United States, under its data processing terms. The hosting country of the Pitch.me server has not been chosen yet; we will name it here before the full service launches. Google's data processing terms include the EU standard contractual clauses and their UK and Swiss versions for data leaving the EEA, the UK and Switzerland. The operator is established in Georgia, which has no EU or UK adequacy decision. Requests and messages you send to talero.dev@gmail.com go to the operator directly and are handled in Georgia; the GDPR and the UK GDPR still apply to that processing. Before the full service launches, we will name here the server's country and the safeguard for any transfer to it.
 
 ### 16. Demo mode and test builds
 
@@ -806,7 +806,7 @@ Closed-testing builds run in **demo mode**, with a built-in test server inside t
 
 We will update this policy, in particular before the full service with the Pitch.me server launches. The new version is published at the same address with a new date. We will tell you in the app about significant changes.
 
-**Changes.** Version 1.2 (December 2, 2026): operator identity updated; no change to data processing. Version 1.1 (11 November 2026): Firebase Crashlytics, Google Analytics for Firebase and Firebase Cloud Messaging are part of the test build; deleting the account in demo mode erases the demo data on the device at once; the demo password is stored as a salted hash.
+**Changes.** Version 1.3 (December 2, 2026): section 15 states how data reaches the operator in Georgia. Version 1.2 (December 2, 2026): operator identity updated; no change to data processing. Version 1.1 (11 November 2026): Firebase Crashlytics, Google Analytics for Firebase and Firebase Cloud Messaging are part of the test build; deleting the account in demo mode erases the demo data on the device at once; the demo password is stored as a salted hash.
 
 ### 18. Contact
 
