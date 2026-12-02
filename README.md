@@ -12,10 +12,10 @@
 |---|---|
 | Приложение | Pitch.me (Android) |
 | Идентификатор пакета | `com.talero.pitchme` |
-| Оператор (контролёр) данных | Индивидуальный предприниматель LEU KRASOUSKI (Individual Entrepreneur LEU KRASOUSKI), торговое наименование Talero Apps (Грузия, идентификационный номер 306553501) |
+| Оператор (контролёр) данных | Talero Apps |
 | Контакт | [talero.dev@gmail.com](mailto:talero.dev@gmail.com) |
-| Дата вступления в силу | 2 декабря 2026 г. |
-| Версия документа | 1.4 |
+| Дата вступления в силу | 11 ноября 2026 г. |
+| Версия документа | 1.1 |
 
 Тексты на русском и английском языках совпадают по содержанию. Если между ними найдётся расхождение, применяется русская версия.
 
@@ -29,7 +29,7 @@
 - Для регистрации нужны номер телефона, имя пользователя, имя, фамилия и пароль. Электронная почта — по желанию.
 - Ваш профиль, видео, проекты и комментарии видят другие пользователи. Сообщения в чатах видят только участники чата.
 - Для роли «Инвестор» нужна проверка паспорта (только с 18 лет). Документы хранятся в закрытом хранилище и удаляются в течение 30 дней после решения (7 дней после отказа).
-- Платные роли «Креатор» и «Инвестор» сейчас не продаются, и Google Play Billing для оплаты не используется; в тестовой сборке покупки имитируются, деньги не списываются. Если платные роли появятся, мы заранее обновим эту политику и назовём платёжного провайдера. Данные банковских карт мы не получаем.
+- Оплата — только через Google Play (и App Store, если выйдет версия для iOS). Данные банковских карт мы не получаем.
 - Рекламу Google AdMob видят только Наблюдатели. В ЕЭЗ, Великобритании и Швейцарии реклама показывается с учётом вашего согласия, данного в форме Google.
 - Мы используем сервисы Google: Google AdMob и Google UMP (реклама и согласие), Firebase Crashlytics (отчёты о сбоях), Google Analytics for Firebase (статистика) и Firebase Cloud Messaging (push-уведомления). Все они работают и в текущей тестовой сборке.
 - Мы не продаём данные за деньги. По законам некоторых штатов США передача данных Google для персонализированной рекламы может считаться «продажей» или «передачей» (sharing); от неё можно отказаться в **Настройки → «Настройки рекламы»** (см. [раздел 12](#ru-12)).
@@ -39,11 +39,11 @@
 
 <a id="ru-2"></a>
 
-Оператор (контролёр) персональных данных в смысле GDPR, UK GDPR, LGPD и аналогичных законов — **индивидуальный предприниматель LEU KRASOUSKI (Individual Entrepreneur LEU KRASOUSKI), торговое наименование Talero Apps** (разработчик приложения Pitch.me в Google Play), зарегистрирован в Реестре предпринимателей Грузии (Национальное агентство публичного реестра), идентификационный номер 306553501; Тбилиси, Грузия; почтовый адрес — по запросу на [talero.dev@gmail.com](mailto:talero.dev@gmail.com). Контакт: [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
+Оператор (контролёр) персональных данных в смысле GDPR, UK GDPR, LGPD и аналогичных законов — **Talero Apps** (разработчик приложения Pitch.me в Google Play). Контакт: [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
 
 Мы не назначали инспектора по защите данных (DPO). По вопросам персональных данных, в том числе как ответственный (encarregado) по LGPD, отвечает Talero Apps, [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
 
-Оператор зарегистрирован в Грузии, за пределами ЕС, ЕЭЗ и Великобритании, и не назначал представителя по ст. 27 GDPR и UK GDPR. Обращайтесь к оператору напрямую: [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
+До запуска полной версии мы назначим представителей в ЕС и Великобритании (ст. 27 GDPR и UK GDPR) или укажем, почему это не требуется, и назовём их в этом разделе.
 
 ### 3. Какие данные мы собираем
 
@@ -55,12 +55,12 @@
 |---|---|---|---|---|
 | Аккаунт и контакты | Номер мобильного телефона; имя пользователя (username); пароль; адрес электронной почты | Регистрация с подтверждением по SMS-коду, один аккаунт на номер, вход (по имени пользователя или почте), восстановление пароля кодом на почту, защита от злоупотреблений | Телефон, имя пользователя и пароль — да. Почта — нет, но без неё нельзя самостоятельно восстановить пароль | Хранится только на устройстве, пароль — в виде хеша с солью; SMS не отправляется |
 | Профиль | Имя, фамилия, короткий заголовок, «о себе», город (свободный текст, по желанию), фото профиля | Ваша страница в соцсети, поиск и рекомендации | Имя, фамилия и имя пользователя — да, остальное — нет | Только на устройстве |
-| Контент | Видеопитчи (файл, подпись, хештеги, настройка комментариев, длительность и технические параметры файла); проекты (название, адрес, категория, описание, город, логотип, стадия, запрашиваемая сумма и инструмент, дата основания, команда, ссылки на прототипы); комментарии; лайки; подписки; репосты; блокировки | Основная функция сервиса: публикация и обсуждение проектов | Нет. Для публикации видео и проектов нужна роль «Креатор» | Файлы остаются на устройстве, ничего не загружается |
+| Контент | Видеопитчи (файл, подпись, хештеги, настройка комментариев, длительность и технические параметры файла); проекты (название, адрес, категория, описание, город, логотип, стадия, запрашиваемая сумма и инструмент, дата основания, команда, ссылки на прототипы); комментарии; лайки; подписки; репосты; блокировки | Основная функция сервиса: публикация и обсуждение проектов | Нет. Для публикации видео и проектов нужна подписка «Креатор» | Файлы остаются на устройстве, ничего не загружается |
 | Отметки инвестора | Отметка «Интересно» или «Инвестировал» по проекту; по желанию сумма, валюта и заметка | Личный учёт интереса инвестора; деньги через приложение не переводятся | Нет | Только на устройстве |
 | Чаты | Текст личных сообщений, ссылки на видео и проекты в сообщениях, отметки о прочтении, настройки «без звука» и «скрыть» | Личная переписка | Нет | Только на устройстве; ответы собеседников в демо генерируются на устройстве |
 | История поиска | Ваши поисковые запросы и их время | Недавние запросы и подсказки | Сохраняется автоматически; можно удалить | Только на устройстве |
 | Проверка личности инвестора | Фото паспорта (приложение для Android отправляет одно изображение); дата рождения (её вносит проверяющий по паспорту); решение и причина отказа. Сервер также умеет принимать PDF, селфи и страну выдачи документа, но приложение для Android их не запрашивает | Подтверждение личности и возраста 18+ для роли «Инвестор» | Только для роли «Инвестор» | Фото паспорта не копируется и не отправляется; проверка в демо одобряется автоматически |
-| Покупки | Роль и тарифный план, платёжный провайдер, идентификатор транзакции или токен покупки, статус и даты подписки, автопродление, сумма и валюта платежа, служебный идентификатор для привязки покупок к аккаунту | Активация платной роли, проверка покупок, бухгалтерский учёт | Только для платных ролей. Сейчас они не продаются; если появятся, до этого мы обновим политику и назовём платёжного провайдера | Покупки ненастоящие: деньги не списываются, Google Play Billing не вызывается; на устройстве сохраняется только выбранный план |
+| Покупки | Роль и тарифный план, магазин, идентификатор транзакции или токен покупки, статус и даты подписки, автопродление, сумма и валюта платежа, служебный идентификатор для привязки покупок к аккаунту | Активация подписки, проверка покупок, бухгалтерский учёт | Только для платных ролей | Покупки ненастоящие: деньги не списываются, Google Play Billing не вызывается; на устройстве сохраняется только выбранный план |
 | Устройство и технические данные | Случайный идентификатор установки; платформа, версия приложения, модель устройства, версия ОС, язык, часовой пояс; токен push-уведомлений; данные сеансов входа; IP-адрес — только в виде хеша или в замаскированном виде | Безопасность, список активных сеансов, доставка уведомлений, ограничение частоты запросов, защита от злоупотреблений | Собираются автоматически | Идентификатор установки и токен push-уведомлений хранятся только на устройстве; токен выдаёт Firebase Cloud Messaging (см. [7.4](#ru-7-4)) |
 | Статистика использования (собственная) | События в приложении: открытые экраны, просмотры и время просмотра видео, просмотры профилей и проектов, репосты, показы рекламы, шаги оформления подписки и проверки паспорта; страна (определяется по языковым настройкам устройства) | Статистика для авторов и инвесторов (только в агрегированном виде), рейтинг проектов, рекомендации, улучшение сервиса | Собираются автоматически | Остаются на устройстве |
 | Реклама (собственная) | Показы, клики, скрытые объявления, позиция в ленте | Ограничение частоты показов, отчёты рекламодателям (только агрегированные) | Только для Наблюдателей | Собственные объявления не показываются; места для рекламы в ленте Наблюдателя заполняет Google AdMob (см. [7.5](#ru-7-5)) |
@@ -80,7 +80,7 @@
 | Интернет и состояние сети (`INTERNET`, `ACCESS_NETWORK_STATE`) | Загрузка ленты и медиа |
 | Камера (`CAMERA`) | Запись видеопитча (по вашему действию) |
 | Уведомления (`POST_NOTIFICATIONS`, Android 13+) | Push-уведомления; запрашивается после пояснения, можно отказать |
-| Google Play Billing (`BILLING`) | Добавляется библиотекой Google Play Billing, которая входит в сборку. Для оплаты она не используется: платные роли сейчас не продаются |
+| Оплата через Google Play (`BILLING`) | Покупка подписок; добавляется библиотекой Google Play Billing |
 | Рекламный идентификатор (`AD_ID`) | Объявлено приложением для рекламы Google AdMob |
 | Базовое состояние телефона (`READ_BASIC_PHONE_STATE`) | Добавляется SDK Google Mobile Ads; доступа к номеру телефона, звонкам и SMS не даёт |
 | Предотвращение спящего режима и фоновая служба (`WAKE_LOCK`, `FOREGROUND_SERVICE`) | Добавляются библиотеками Google Mobile Ads и Android WorkManager для фоновых задач |
@@ -98,7 +98,7 @@
 - Показываем ваш профиль, видео и проекты другим пользователям, строим ленту, поиск и рекомендации.
 - Доставляем личные сообщения и уведомления.
 - Проверяем личность и возраст тех, кто хочет стать Инвестором.
-- Активируем и проверяем покупки и ведём бухгалтерский учёт — если платные роли появятся в продаже.
+- Активируем и проверяем подписки, ведём бухгалтерский учёт.
 - Показываем авторам и инвесторам статистику и рейтинг проектов — только в агрегированном виде, без сведений о том, кто именно что смотрел.
 - Показываем рекламу Наблюдателям и ограничиваем частоту её показа.
 - Защищаем сервис: ограничиваем частоту запросов, выявляем злоупотребления, рассматриваем жалобы, ведём журнал действий администраторов.
@@ -151,11 +151,11 @@
 
 Мы передаём данные только перечисленным ниже поставщикам. Обработчики действуют по нашему поручению и получают данные только в объёме, нужном для их функции. Google в отношении данных AdMob действует как независимый контролёр. Где поставщик ещё не выбран, он назван по типу; до запуска полной версии мы укажем его в этой политике.
 
-#### 7.1 Оплата платных ролей
+#### 7.1 Google Play Billing
 
 <a id="ru-7-1"></a>
 
-Платные роли «Креатор» и «Инвестор» сейчас не продаются. Google Play Billing для оплаты не используется: библиотека Google Play Billing входит в сборку приложения (отсюда разрешение `BILLING`, см. раздел 3.1), но приложение её не вызывает, а в тестовой сборке покупки имитируются (см. [раздел 16](#ru-16)). Если платные роли появятся, до этого мы обновим эту политику и назовём платёжного провайдера и данные, которые он будет получать.
+Обрабатывает оплату подписок. Платёжные данные вы вводите только в Google Play; мы получаем идентификатор транзакции или токен покупки и проверяем его у Google. Уведомления Google Play о статусе подписки поступают на наш сервер. В демо-сборке Google Play Billing не вызывается. Политика Google: <https://policies.google.com/privacy>.
 
 #### 7.2 Firebase Crashlytics (Google)
 
@@ -240,7 +240,7 @@ Google действует как независимый контролёр да�
 
 <a id="ru-8"></a>
 
-- **Рекламу видят только Наблюдатели.** Пользователи с ролями «Креатор» и «Инвестор» рекламу не видят. Проверка согласия и рекламный SDK при этом запускаются у всех пользователей (см. [7.5](#ru-7-5)).
+- **Рекламу видят только Наблюдатели.** Подписчики «Креатор» и «Инвестор» рекламу не видят. Проверка согласия и рекламный SDK при этом запускаются у всех пользователей (см. [7.5](#ru-7-5)).
 - Объявления показываются в ленте между видео. В текущей тестовой сборке это объявления Google AdMob; собственные объявления появятся в полной версии.
 - **Согласие в ЕЭЗ, Великобритании и Швейцарии.** Реклама AdMob сохраняет и считывает данные на устройстве, поэтому здесь она показывается с учётом вашего согласия, данного в форме Google UMP. Если вы откажетесь, Google может показывать ограниченную рекламу без идентификаторов (limited ads).
 - **Персонализированная и неперсонализированная реклама.** Персонализированная реклама подбирается с учётом рекламного идентификатора и других данных, которые собирает Google. Неперсонализированная учитывает только контекст (например, примерное местоположение и приложение).
@@ -288,6 +288,8 @@ Google действует как независимый контролёр да�
 **В приложении:** **Настройки → Удалить аккаунт**, затем подтвердите паролем.
 
 **На сайте:** <https://talero-dev.github.io/pitchme/delete-account/> — инструкция и адрес электронной почты для запроса удаления без переустановки приложения. Напишите на [talero.dev@gmail.com](mailto:talero.dev@gmail.com) с темой «Pitch.me: удаление аккаунта».
+
+**Подписку удаление аккаунта не отменяет.** Отмените её в Google Play: **Play Маркет → Профиль → Платежи и подписки → Подписки**.
 
 **Демо-сборка (сейчас):** после подтверждения паролем демо-данные **сразу** стираются с устройства, без 14-дневного срока: аккаунт, профиль, проекты, чаты, покупки и остальные изменения, сделанные в демо, идентификатор устройства и сеанс входа. Приложение показывает «Аккаунт и данные демо удалены» и возвращается на приветственный экран (подробнее — в [разделе 16](#ru-16)). Копии демо-данных у нас нет, поэтому на запрос по почте мы можем ответить только этой инструкцией.
 
@@ -373,7 +375,7 @@ Pitch.me не предназначен для детей. Пользоватьс
 
 <a id="ru-15"></a>
 
-Google обрабатывает данные AdMob и Firebase (в том числе из текущей тестовой сборки) на серверах в разных странах, в том числе в США, по своим условиям обработки данных. Страна размещения сервера Pitch.me ещё не выбрана; мы укажем её в этой политике до запуска полной версии. Условия обработки данных Google включают стандартные договорные условия ЕС, а также их британскую и швейцарскую версии, для данных, которые покидают ЕЭЗ, Великобританию и Швейцарию. Оператор зарегистрирован в Грузии; решения ЕС или Великобритании об адекватности защиты данных для Грузии нет. Запросы и сообщения, которые вы отправляете на talero.dev@gmail.com, попадают напрямую к оператору и рассматриваются в Грузии; GDPR и UK GDPR к этой обработке всё равно применяются. До запуска полной версии мы укажем здесь страну сервера и механизм защиты для передачи данных на него.
+Google обрабатывает данные AdMob и Firebase (в том числе из текущей тестовой сборки) на серверах в разных странах, в том числе в США, по своим условиям обработки данных. Страна размещения сервера Pitch.me ещё не выбрана; мы укажем её в этой политике до запуска полной версии. При передаче данных за пределы ЕЭЗ, Великобритании или Бразилии мы используем предусмотренные законом механизмы, например стандартные договорные условия.
 
 ### 16. Демо-режим и тестовые сборки
 
@@ -397,13 +399,13 @@ Google обрабатывает данные AdMob и Firebase (в том чис
 
 Мы будем обновлять эту политику, в частности перед запуском полной версии с сервером Pitch.me. Новая версия публикуется по тому же адресу с новой датой. О существенных изменениях мы сообщим в приложении.
 
-**Изменения.** Версия 1.4 (2 декабря 2026 г.): платные роли не продаются, Google Play Billing для оплаты не используется; разрешение `BILLING` добавляет библиотека, которая входит в сборку, но для оплаты не применяется; убрана инструкция по отмене подписки в Google Play; если платные роли появятся, политика будет обновлена до этого с указанием платёжного провайдера. Версия 1.3 (2 декабря 2026 г.): в разделе 15 описано, как данные попадают к оператору в Грузии. Версия 1.2 (2 декабря 2026 г.): обновлены сведения об операторе; обработка данных не изменилась. Версия 1.1 (11 ноября 2026 г.): Firebase Crashlytics, Google Analytics for Firebase и Firebase Cloud Messaging входят в тестовую сборку; удаление аккаунта в демо-режиме сразу стирает демо-данные на устройстве; пароль в демо хранится в виде хеша с солью.
+**Изменения.** Версия 1.1 (11 ноября 2026 г.): Firebase Crashlytics, Google Analytics for Firebase и Firebase Cloud Messaging входят в тестовую сборку; удаление аккаунта в демо-режиме сразу стирает демо-данные на устройстве; пароль в демо хранится в виде хеша с солью.
 
 ### 18. Контакты
 
 <a id="ru-18"></a>
 
-**Talero Apps** (индивидуальный предприниматель LEU KRASOUSKI), Тбилиси, Грузия — [talero.dev@gmail.com](mailto:talero.dev@gmail.com)
+**Talero Apps** — [talero.dev@gmail.com](mailto:talero.dev@gmail.com)
 
 *Эта политика относится к приложению Pitch.me (`com.talero.pitchme`) в Google Play. Опубликованная версия: <https://talero-dev.github.io/pitchme/privacy/>.*
 
@@ -417,10 +419,10 @@ Google обрабатывает данные AdMob и Firebase (в том чис
 |---|---|
 | App | Pitch.me (Android) |
 | Package name | `com.talero.pitchme` |
-| Data controller | Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps (Georgia, identification number 306553501) |
+| Data controller | Talero Apps |
 | Contact | [talero.dev@gmail.com](mailto:talero.dev@gmail.com) |
-| Effective date | December 2, 2026 |
-| Document version | 1.4 |
+| Effective date | 11 November 2026 |
+| Document version | 1.1 |
 
 The Russian and English texts have the same content. If they differ, the Russian version prevails.
 
@@ -434,7 +436,7 @@ The Russian and English texts have the same content. If they differ, the Russian
 - To sign up you need a phone number, a username, a first and last name and a password. E-mail is optional.
 - Other users see your profile, videos, projects and comments. Chat messages are seen only by the people in the chat.
 - The Investor role requires a passport check (18+ only). Documents are kept in private storage and deleted within 30 days of the decision (7 days after a rejection).
-- The paid Creator and Investor roles are not offered for purchase now, and Google Play Billing is not used for payments; in the test build purchases are simulated and nothing is charged. If paid roles are introduced, we will update this policy before then and name the payment provider. We never receive card details.
+- Payments go only through Google Play (and the App Store if an iOS version is released). We never receive card details.
 - Only Observers see Google AdMob ads. In the EEA, the UK and Switzerland, ads follow the consent you give in Google's form.
 - We use Google services: Google AdMob and Google UMP (ads and consent), Firebase Crashlytics (crash reports), Google Analytics for Firebase (usage statistics) and Firebase Cloud Messaging (push notifications). All of them are also in the current test build.
 - We do not sell data for money. Under the laws of some US states, sharing data with Google for personalised ads may count as a "sale" or "sharing"; you can opt out in **Settings → Ad settings** (see [section 12](#en-12)).
@@ -444,11 +446,11 @@ The Russian and English texts have the same content. If they differ, the Russian
 
 <a id="en-2"></a>
 
-The controller of personal data under the GDPR, UK GDPR, LGPD and similar laws is **Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps** (the developer of Pitch.me on Google Play), registered in the Registry of Entrepreneurs of Georgia (National Agency of Public Registry), identification number 306553501; Tbilisi, Georgia; postal address available on request at [talero.dev@gmail.com](mailto:talero.dev@gmail.com). Contact: [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
+The controller of personal data under the GDPR, UK GDPR, LGPD and similar laws is **Talero Apps** (the developer of Pitch.me on Google Play). Contact: [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
 
 We have not appointed a data protection officer (DPO). Talero Apps handles questions about personal data, including as the LGPD encarregado, at [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
 
-The operator is established in Georgia, outside the EU, the EEA and the UK, and has not designated a representative under Art. 27 GDPR or UK GDPR. Contact the operator directly at [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
+Before the full service launches, we will appoint representatives in the EU and the UK (Art. 27 GDPR and UK GDPR) or explain why this is not required, and name them in this section.
 
 ### 3. Data we collect
 
@@ -460,12 +462,12 @@ The table describes the full service. The last column and [section 16](#en-16) s
 |---|---|---|---|---|
 | Account and contact | Mobile phone number; username; password; e-mail address | Sign-up confirmed by an SMS code, one account per number, login (by username or e-mail), password reset by an e-mailed code, abuse prevention | Phone, username and password: yes. E-mail: no, but without it you cannot reset your password yourself | Stored on the device only, the password as a salted hash; no SMS is sent |
 | Profile | First name, last name, headline, bio, city (free text, optional), profile photo | Your social profile, search and recommendations | First name, last name and username: yes; the rest: no | Device only |
-| Content | Video pitches (file, caption, hashtags, comment setting, duration and technical file details); projects (name, handle, category, description, city, logo, stage, amount sought and instrument, founding date, team, prototype links); comments; likes; follows; shares; blocks | The core of the service: publishing and discussing projects | No. Publishing videos and projects requires the Creator role | Files stay on the device; nothing is uploaded |
+| Content | Video pitches (file, caption, hashtags, comment setting, duration and technical file details); projects (name, handle, category, description, city, logo, stage, amount sought and instrument, founding date, team, prototype links); comments; likes; follows; shares; blocks | The core of the service: publishing and discussing projects | No. Publishing videos and projects requires the Creator subscription | Files stay on the device; nothing is uploaded |
 | Investor marks | An "Interested" or "Invested" mark on a project; optionally an amount, currency and note | The investor's own record of interest; no money moves through the app | No | Device only |
 | Chats | Direct-message text, links to videos and projects in messages, read status, mute and hide settings | Private messaging | No | Device only; in the demo, replies from other people are generated on the device |
 | Search history | Your search queries and when you made them | Recent searches and suggestions | Saved automatically; you can delete it | Device only |
 | Investor identity check | A passport photo (the Android app sends one image); date of birth (entered by the reviewer from the passport); the decision and any rejection reason. The server can also accept a PDF, a selfie and the issuing country, but the Android app does not ask for them | Confirming identity and 18+ age for the Investor role | Only for the Investor role | The passport photo is not copied or sent; the demo check is approved automatically |
-| Purchases | Role and plan, payment provider, transaction ID or purchase token, subscription status and dates, auto-renewal, payment amount and currency, an internal ID that links purchases to your account | Activating a paid role, verifying purchases, accounting | Only for the paid roles. They are not offered for purchase now; if they are introduced, we will update this policy first and name the payment provider | Purchases are simulated: no money is charged and Google Play Billing is not called; only the chosen plan is saved on the device |
+| Purchases | Role and plan, store, transaction ID or purchase token, subscription status and dates, auto-renewal, payment amount and currency, an internal ID that links purchases to your account | Activating subscriptions, verifying purchases, accounting | Only for the paid roles | Purchases are simulated: no money is charged and Google Play Billing is not called; only the chosen plan is saved on the device |
 | Device and technical data | A random per-install ID; platform, app version, device model, OS version, language, time zone; push-notification token; login session details; IP address, kept only as a hash or in masked form | Security, the list of active sessions, notification delivery, rate limiting, abuse prevention | Collected automatically | The install ID and the push-notification token stay on the device; the token is issued by Firebase Cloud Messaging (see [7.4](#en-7-4)) |
 | Usage statistics (our own) | In-app events: screens opened, video views and watch time, profile and project views, shares, ad impressions, subscription and passport-check steps; country (taken from the device language settings) | Statistics for creators and investors (aggregated only), project ratings, recommendations, improving the service | Collected automatically | Stays on the device |
 | Ads (our own) | Impressions, clicks, hidden ads, position in the feed | Frequency capping, reports to advertisers (aggregated only) | Observers only | Our own ads are not shown; the ad slots in the Observer feed are filled by Google AdMob (see [7.5](#en-7-5)) |
@@ -485,7 +487,7 @@ We do **not** ask for your date of birth at sign-up, receive card details, colle
 | Internet and network state (`INTERNET`, `ACCESS_NETWORK_STATE`) | Loading the feed and media |
 | Camera (`CAMERA`) | Recording a video pitch (when you choose to) |
 | Notifications (`POST_NOTIFICATIONS`, Android 13+) | Push notifications; asked after an explanation, you can decline |
-| Google Play Billing (`BILLING`) | Added by the Google Play Billing library, which is part of the build. It is not used for payments: paid roles are not offered for purchase now |
+| Google Play billing (`BILLING`) | Buying subscriptions; added by the Google Play Billing library |
 | Advertising ID (`AD_ID`) | Declared by the app for Google AdMob ads |
 | Basic phone state (`READ_BASIC_PHONE_STATE`) | Added by the Google Mobile Ads SDK; gives no access to your phone number, calls or SMS |
 | Keep awake and foreground service (`WAKE_LOCK`, `FOREGROUND_SERVICE`) | Added by the Google Mobile Ads and Android WorkManager libraries for background tasks |
@@ -503,7 +505,7 @@ Photos and videos from your gallery are chosen through the system picker: the ap
 - To show your profile, videos and projects to other users and to build the feed, search and recommendations.
 - To deliver direct messages and notifications.
 - To verify the identity and age of people who want to become Investors.
-- To activate and verify purchases and keep accounting records, if paid roles are introduced.
+- To activate and verify subscriptions and keep accounting records.
 - To show creators and investors statistics and project ratings, in aggregated form only, without showing who watched what.
 - To show ads to Observers and cap how often they appear.
 - To protect the service: rate limiting, abuse detection, handling reports, and an audit log of administrator actions.
@@ -556,11 +558,11 @@ We do not sell data for money. Under the laws of some US states, sharing data wi
 
 We share data only with the providers below. Processors act on our instructions and receive data only as far as each needs for its function. Google acts as an independent controller for AdMob data. Where a provider has not been chosen yet, it is described by type; we will name it in this policy before the full service launches.
 
-#### 7.1 Paying for paid roles
+#### 7.1 Google Play Billing
 
 <a id="en-7-1"></a>
 
-The paid Creator and Investor roles are not offered for purchase now. Google Play Billing is not used for payments: the Google Play Billing library is part of the app build (hence the `BILLING` permission, see section 3.1), but the app does not call it, and in the test build purchases are simulated (see [section 16](#en-16)). If paid roles are introduced, we will update this policy before then and name the payment provider and the data it will receive.
+Handles subscription payments. You enter payment details only in Google Play; we receive a transaction ID or purchase token and verify it with Google. Google Play sends subscription status notifications to our server. Google Play Billing is not called in the demo build. Google's policy: <https://policies.google.com/privacy>.
 
 #### 7.2 Firebase Crashlytics (Google)
 
@@ -645,7 +647,7 @@ We may also disclose data where the law or a binding request from a public autho
 
 <a id="en-8"></a>
 
-- **Only Observers see ads.** Users with the Creator or Investor role see no ads. The consent check and the ads SDK still start for every user (see [7.5](#en-7-5)).
+- **Only Observers see ads.** Creator and Investor subscribers see no ads. The consent check and the ads SDK still start for every user (see [7.5](#en-7-5)).
 - Ads appear in the feed between videos. In the current test build they are Google AdMob ads; our own ads will come with the full service.
 - **Consent in the EEA, UK and Switzerland.** AdMob ads store and read information on the device, so here they follow the consent you give in the Google UMP form. If you refuse, Google may show limited ads without identifiers.
 - **Personalised and non-personalised ads.** Personalised ads are chosen using the Advertising ID and other data Google collects. Non-personalised ads use only context (such as approximate location and the app).
@@ -693,6 +695,8 @@ We may also disclose data where the law or a binding request from a public autho
 **In the app:** **Settings → Delete account**, then confirm with your password.
 
 **On the web:** <https://talero-dev.github.io/pitchme/delete-account/#en> gives instructions and an e-mail address for requesting deletion without reinstalling the app. E-mail [talero.dev@gmail.com](mailto:talero.dev@gmail.com) with the subject "Pitch.me: account deletion".
+
+**Deleting your account does not cancel a subscription.** Cancel it in Google Play: **Play Store → Profile → Payments & subscriptions → Subscriptions**.
 
 **Demo build (now):** once you confirm with your password, the demo data is erased from the device **at once**, with no 14-day period: the account, profile, projects, chats, purchases and other changes made in the demo, the device ID and the login session. The app shows "Account and demo data erased" and returns to the Welcome screen (details in [section 16](#en-16)). We hold no copy of demo data, so we can answer an e-mail request only with these instructions.
 
@@ -778,7 +782,7 @@ No system is perfectly secure. If we learn of a breach affecting your data, we w
 
 <a id="en-15"></a>
 
-Google processes AdMob and Firebase data (including data from the current test build) on servers in several countries, including the United States, under its data processing terms. The hosting country of the Pitch.me server has not been chosen yet; we will name it here before the full service launches. Google's data processing terms include the EU standard contractual clauses and their UK and Swiss versions for data leaving the EEA, the UK and Switzerland. The operator is established in Georgia, which has no EU or UK adequacy decision. Requests and messages you send to talero.dev@gmail.com go to the operator directly and are handled in Georgia; the GDPR and the UK GDPR still apply to that processing. Before the full service launches, we will name here the server's country and the safeguard for any transfer to it.
+Google processes AdMob and Firebase data (including data from the current test build) on servers in several countries, including the United States, under its data processing terms. The hosting country of the Pitch.me server has not been chosen yet; we will name it here before the full service launches. When data leaves the EEA, the UK or Brazil, we use the safeguards the law provides, such as standard contractual clauses.
 
 ### 16. Demo mode and test builds
 
@@ -802,12 +806,12 @@ Closed-testing builds run in **demo mode**, with a built-in test server inside t
 
 We will update this policy, in particular before the full service with the Pitch.me server launches. The new version is published at the same address with a new date. We will tell you in the app about significant changes.
 
-**Changes.** Version 1.4 (December 2, 2026): paid roles are not offered for purchase and Google Play Billing is not used for payments; the `BILLING` permission comes from a library that is part of the build but is not used for payments; the instructions for cancelling a subscription in Google Play were removed; if paid roles are introduced, the policy will be updated first and will name the payment provider. Version 1.3 (December 2, 2026): section 15 states how data reaches the operator in Georgia. Version 1.2 (December 2, 2026): operator identity updated; no change to data processing. Version 1.1 (11 November 2026): Firebase Crashlytics, Google Analytics for Firebase and Firebase Cloud Messaging are part of the test build; deleting the account in demo mode erases the demo data on the device at once; the demo password is stored as a salted hash.
+**Changes.** Version 1.1 (11 November 2026): Firebase Crashlytics, Google Analytics for Firebase and Firebase Cloud Messaging are part of the test build; deleting the account in demo mode erases the demo data on the device at once; the demo password is stored as a salted hash.
 
 ### 18. Contact
 
 <a id="en-18"></a>
 
-**Talero Apps** (Individual Entrepreneur LEU KRASOUSKI), Tbilisi, Georgia — [talero.dev@gmail.com](mailto:talero.dev@gmail.com)
+**Talero Apps** — [talero.dev@gmail.com](mailto:talero.dev@gmail.com)
 
 *This policy covers the Pitch.me app (`com.talero.pitchme`) on Google Play. Published version: <https://talero-dev.github.io/pitchme/en/privacy/>.*
