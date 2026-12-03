@@ -12,10 +12,10 @@
 |---|---|
 | Приложение | Pitch.me (Android) |
 | Идентификатор пакета | `com.talero.pitchme` |
-| Оператор (контролёр) данных | Talero Apps |
+| Оператор (контролёр) данных | Leu Krasouski (торговое наименование Talero Apps); Варшава, Польша |
 | Контакт | [talero.dev@gmail.com](mailto:talero.dev@gmail.com) |
-| Дата вступления в силу | 11 ноября 2026 г. |
-| Версия документа | 1.1 |
+| Дата вступления в силу | 3 декабря 2026 г. |
+| Версия документа | 1.2 |
 
 Тексты на русском и английском языках совпадают по содержанию. Если между ними найдётся расхождение, применяется русская версия.
 
@@ -39,11 +39,11 @@
 
 <a id="ru-2"></a>
 
-Оператор (контролёр) персональных данных в смысле GDPR, UK GDPR, LGPD и аналогичных законов — **Talero Apps** (разработчик приложения Pitch.me в Google Play). Контакт: [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
+Оператор (контролёр) персональных данных в смысле GDPR, UK GDPR, LGPD и аналогичных законов — **Leu Krasouski (торговое наименование Talero Apps)** (разработчик приложения Pitch.me в Google Play); Варшава, Польша (почтовый адрес — по запросу на [talero.dev@gmail.com](mailto:talero.dev@gmail.com)). Контакт: [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
 
 Мы не назначали инспектора по защите данных (DPO). По вопросам персональных данных, в том числе как ответственный (encarregado) по LGPD, отвечает Talero Apps, [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
 
-До запуска полной версии мы назначим представителей в ЕС и Великобритании (ст. 27 GDPR и UK GDPR) или укажем, почему это не требуется, и назовём их в этом разделе.
+Оператор находится в Европейском союзе (в Польше), поэтому назначать представителя в ЕС по ст. 27 GDPR не требуется. Вы можете подать жалобу в польский надзорный орган — Председателю Управления по защите персональных данных (Prezes Urzędu Ochrony Danych Osobowych, UODO, [uodo.gov.pl](https://uodo.gov.pl/)) — или в надзорный орган своей страны ЕС/ЕЭЗ. Представитель в Великобритании по ст. 27 UK GDPR пока не назначен; обращайтесь к оператору напрямую: [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
 
 ### 3. Какие данные мы собираем
 
@@ -325,7 +325,7 @@ Google действует как независимый контролёр да�
 - ограничить обработку или возразить против неё, в том числе против обработки на основании законного интереса;
 - отозвать согласие: на рекламу и статистику Google Analytics — в **Настройки → «Настройки рекламы»**; на уведомления — в настройках Android;
 - узнать, с кем мы делимся данными (см. [раздел 7](#ru-7));
-- подать жалобу в надзорный орган (например, в ANPD в Бразилии или в орган по защите данных вашей страны в ЕС).
+- подать жалобу в надзорный орган: в Польше это Председатель Управления по защите персональных данных (Prezes Urzędu Ochrony Danych Osobowych, UODO, [uodo.gov.pl](https://uodo.gov.pl/)); можно также обратиться в орган по защите данных своей страны ЕС/ЕЭЗ, а в Бразилии — в ANPD.
 
 Чтобы воспользоваться правами, напишите на [talero.dev@gmail.com](mailto:talero.dev@gmail.com) с темой «Запрос субъекта данных». Мы можем попросить подтвердить, что аккаунт принадлежит вам. Мы отвечаем в течение 15 дней (LGPD), 30 дней (GDPR) или 45 дней (законы штатов США). Выгрузку данных сейчас можно запросить по почте.
 
@@ -399,13 +399,15 @@ Google обрабатывает данные AdMob и Firebase (в том чис
 
 Мы будем обновлять эту политику, в частности перед запуском полной версии с сервером Pitch.me. Новая версия публикуется по тому же адресу с новой датой. О существенных изменениях мы сообщим в приложении.
 
-**Изменения.** Версия 1.1 (11 ноября 2026 г.): Firebase Crashlytics, Google Analytics for Firebase и Firebase Cloud Messaging входят в тестовую сборку; удаление аккаунта в демо-режиме сразу стирает демо-данные на устройстве; пароль в демо хранится в виде хеша с солью.
+**Изменения.** Версия 1.2 (3 декабря 2026 г.): указаны сведения об операторе — Leu Krasouski (Talero Apps), Варшава, Польша; обработка данных не изменилась. Версия 1.1 (11 ноября 2026 г.): Firebase Crashlytics, Google Analytics for Firebase и Firebase Cloud Messaging входят в тестовую сборку; удаление аккаунта в демо-режиме сразу стирает демо-данные на устройстве; пароль в демо хранится в виде хеша с солью.
 
 ### 18. Контакты
 
 <a id="ru-18"></a>
 
-**Talero Apps** — [talero.dev@gmail.com](mailto:talero.dev@gmail.com)
+**Leu Krasouski (торговое наименование Talero Apps)** — [talero.dev@gmail.com](mailto:talero.dev@gmail.com)
+
+Варшава, Польша (почтовый адрес — по запросу на [talero.dev@gmail.com](mailto:talero.dev@gmail.com))
 
 *Эта политика относится к приложению Pitch.me (`com.talero.pitchme`) в Google Play. Опубликованная версия: <https://talero-dev.github.io/pitchme/privacy/>.*
 
@@ -419,10 +421,10 @@ Google обрабатывает данные AdMob и Firebase (в том чис
 |---|---|
 | App | Pitch.me (Android) |
 | Package name | `com.talero.pitchme` |
-| Data controller | Talero Apps |
+| Data controller | Leu Krasouski, trading as Talero Apps; Warsaw, Poland |
 | Contact | [talero.dev@gmail.com](mailto:talero.dev@gmail.com) |
-| Effective date | 11 November 2026 |
-| Document version | 1.1 |
+| Effective date | December 3, 2026 |
+| Document version | 1.2 |
 
 The Russian and English texts have the same content. If they differ, the Russian version prevails.
 
@@ -446,11 +448,11 @@ The Russian and English texts have the same content. If they differ, the Russian
 
 <a id="en-2"></a>
 
-The controller of personal data under the GDPR, UK GDPR, LGPD and similar laws is **Talero Apps** (the developer of Pitch.me on Google Play). Contact: [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
+The controller of personal data under the GDPR, UK GDPR, LGPD and similar laws is **Leu Krasouski, trading as Talero Apps** (the developer of Pitch.me on Google Play); Warsaw, Poland (postal address available on request at [talero.dev@gmail.com](mailto:talero.dev@gmail.com)). Contact: [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
 
 We have not appointed a data protection officer (DPO). Talero Apps handles questions about personal data, including as the LGPD encarregado, at [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
 
-Before the full service launches, we will appoint representatives in the EU and the UK (Art. 27 GDPR and UK GDPR) or explain why this is not required, and name them in this section.
+The operator is established in the European Union (Poland), so no EU representative under Art. 27 GDPR is needed. You can complain to the Polish supervisory authority, the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, UODO, [uodo.gov.pl](https://uodo.gov.pl/)), or to the supervisory authority of your own EU/EEA country. A UK representative under Art. 27 UK GDPR has not been appointed yet; contact the operator directly at [talero.dev@gmail.com](mailto:talero.dev@gmail.com).
 
 ### 3. Data we collect
 
@@ -732,7 +734,7 @@ Depending on where you live (GDPR, UK GDPR, LGPD, US state laws and similar laws
 - restrict or object to processing, including processing based on legitimate interests;
 - withdraw consent: for ads and Google Analytics statistics in **Settings → Ad settings**; for notifications in Android settings;
 - know whom we share data with (see [section 7](#en-7));
-- complain to a supervisory authority (for example the ANPD in Brazil or your national data protection authority in the EU).
+- complain to a supervisory authority: in Poland, the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, UODO, [uodo.gov.pl](https://uodo.gov.pl/)); you can also complain to the data protection authority of your own EU/EEA country or, in Brazil, to the ANPD.
 
 To exercise these rights, e-mail [talero.dev@gmail.com](mailto:talero.dev@gmail.com) with the subject "Data subject request". We may ask you to confirm that the account is yours. We reply within 15 days (LGPD), 30 days (GDPR) or 45 days (US state laws). A copy of your data can currently be requested by e-mail.
 
@@ -806,12 +808,14 @@ Closed-testing builds run in **demo mode**, with a built-in test server inside t
 
 We will update this policy, in particular before the full service with the Pitch.me server launches. The new version is published at the same address with a new date. We will tell you in the app about significant changes.
 
-**Changes.** Version 1.1 (11 November 2026): Firebase Crashlytics, Google Analytics for Firebase and Firebase Cloud Messaging are part of the test build; deleting the account in demo mode erases the demo data on the device at once; the demo password is stored as a salted hash.
+**Changes.** Version 1.2 (December 3, 2026): operator identity stated: Leu Krasouski (Talero Apps), Warsaw, Poland; no change to data processing. Version 1.1 (11 November 2026): Firebase Crashlytics, Google Analytics for Firebase and Firebase Cloud Messaging are part of the test build; deleting the account in demo mode erases the demo data on the device at once; the demo password is stored as a salted hash.
 
 ### 18. Contact
 
 <a id="en-18"></a>
 
-**Talero Apps** — [talero.dev@gmail.com](mailto:talero.dev@gmail.com)
+**Leu Krasouski, trading as Talero Apps** — [talero.dev@gmail.com](mailto:talero.dev@gmail.com)
+
+Warsaw, Poland (postal address available on request at [talero.dev@gmail.com](mailto:talero.dev@gmail.com))
 
 *This policy covers the Pitch.me app (`com.talero.pitchme`) on Google Play. Published version: <https://talero-dev.github.io/pitchme/en/privacy/>.*
